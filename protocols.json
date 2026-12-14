@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10",
+ "checked": "2026-12-14",
  "source": "https://www.eviq.org.au/sitemap.xml",
  "protocols": [
   {
@@ -8,7 +8,7 @@
    "title": "Bladder carcinoma definitive EBRT with or without chemotherapy",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/urogenital/bladder/1025-bladder-carcinoma-definitive-ebrt-with-or-wit",
-   "lastmod": "2025-04-11"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "1026",
@@ -96,7 +96,7 @@
    "title": "Rectal neoadjuvant EBRT chemoradiation pre-operative long-course",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/colorectal/1863-rectal-neoadjuvant-ebrt-chemoradiation-pre-op",
-   "lastmod": "2025-08-04"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "1868",
@@ -104,7 +104,7 @@
    "title": "Rectal adjuvant EBRT chemoradiation post-operative",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/colorectal/1868-rectal-adjuvant-ebrt-chemoradiation-post-oper",
-   "lastmod": "2025-08-04"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "1874",
@@ -112,7 +112,7 @@
    "title": "Rectal neoadjuvant EBRT pre-operative short-course",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/colorectal/1874-rectal-neoadjuvant-ebrt-pre-operative-short-c",
-   "lastmod": "2025-08-04"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "105",
@@ -176,7 +176,7 @@
    "title": "Gynaecological endometrium definitive HDR brachytherapy alone or boost",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/gynaecological/3747-gynaecological-endometrium-definitive-hdr-bra",
-   "lastmod": "2026-10-07"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "3748",
@@ -184,7 +184,7 @@
    "title": "Gynaecological vulval adjuvant EBRT",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/gynaecological/3748-gynaecological-vulval-adjuvant-ebrt",
-   "lastmod": "2026-10-07"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "3749",
@@ -192,7 +192,7 @@
    "title": "Gynaecological vulval definitive or neoadjuvant EBRT with or without chemotherapy",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/gynaecological/3749-gynaecological-vulval-definitive-or-neoadjuva",
-   "lastmod": "2026-10-07"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "1245",
@@ -248,7 +248,7 @@
    "title": "Non-Hodgkin primary cutaneous T-cell lymphoma definitive or palliative EBRT",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/haematology/4401-non-hodgkin-primary-cutaneous-t-cell-lymphoma",
-   "lastmod": "2025-12-05"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "4531",
@@ -256,7 +256,7 @@
    "title": "Total body irradiation (TBI) EBRT",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/haematology/4531-total-body-irradiation-tbi-ebrt",
-   "lastmod": "2025-12-05"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "4617",
@@ -264,7 +264,7 @@
    "title": "Non-Hodgkin primary cutaneous T-cell lymphoma palliative total skin electron therapy",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/haematology/4617-non-hodgkin-primary-cutaneous-t-cell-lymphoma",
-   "lastmod": "2025-12-05"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "1768",
@@ -504,7 +504,7 @@
    "title": "Brain metastases palliative EBRT stereotactic post-operative",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/palliative/3572-brain-metastases-palliative-ebrt-stereotactic",
-   "lastmod": "2025-12-15"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "3882",
@@ -520,7 +520,7 @@
    "title": "Spinal bone metastases palliative EBRT stereotactic",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/palliative/4098-spinal-bone-metastases-palliative-ebrt-stereo",
-   "lastmod": "2026-03-06"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "4099",
@@ -552,7 +552,7 @@
    "title": "Prostate adenocarcinoma definitive HDR brachytherapy boost",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/urogenital/prostate/415-prostate-adenocarcinoma-definitive-hdr-brachy",
-   "lastmod": "2025-07-29"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "416",
@@ -560,7 +560,7 @@
    "title": "Prostate adenocarcinoma definitive LDR brachytherapy permanent seeds",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/urogenital/prostate/416-prostate-adenocarcinoma-definitive-ldr-brachyt",
-   "lastmod": "2025-07-29"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "3657",
@@ -568,7 +568,7 @@
    "title": "Prostate adenocarcinoma definitive EBRT prostate and pelvic lymph nodes",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/urogenital/prostate/3657-prostate-adenocarcinoma-definitive-ebrt-prost",
-   "lastmod": "2026-01-16"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "3659",
@@ -576,7 +576,7 @@
    "title": "Prostate adenocarcinoma palliative EBRT low volume metastatic disease",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/urogenital/prostate/3659-prostate-adenocarcinoma-palliative-ebrt-low-v",
-   "lastmod": "2025-02-07"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "4140",
@@ -584,7 +584,7 @@
    "title": "Prostate adenocarcinoma definitive ultra-hypofractionated stereotactic EBRT",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/urogenital/prostate/4140-prostate-adenocarcinoma-definitive-ultra-hypo",
-   "lastmod": "2025-03-11"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "4487",
@@ -592,7 +592,7 @@
    "title": "Prostate adenocarcinoma prostate bed salvage or adjuvant EBRT",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/urogenital/prostate/4487-prostate-adenocarcinoma-prostate-bed-salvage",
-   "lastmod": "2025-03-11"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "203",
@@ -768,7 +768,7 @@
    "title": "Oesophageal neoadjuvant EBRT chemoradiation",
    "off": false,
    "url": "https://www.eviq.org.au/radiation-oncology/upper-gastrointestinal/1861-oesophageal-neoadjuvant-ebrt-chemoradiation",
-   "lastmod": "2025-11-27"
+   "lastmod": "2026-12-11"
   },
   {
    "id": "1865",
